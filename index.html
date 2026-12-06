@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Influencer Dashboard</title>
+
+  <!-- Tailwind CSS v4 -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-slate-100 min-h-screen">
+
+  <!-- HEADER -->
+  <header class="bg-white border-b shadow-sm">
+    <div class="max-w-6xl mx-auto px-6 py-4">
+
+      <h1 class="text-3xl font-bold text-slate-900">
+        Influencer Dashboard
+      </h1>
+
+      <p class="text-slate-500">
+        Social media performance overview
+      </p>
+
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="max-w-6xl mx-auto p-6">
+
+    <!-- ================================= -->
+    <!-- TOP BLOCK: KPI CARDS -->
+    <!-- ================================= -->
+
+    <section class="mb-8">
+
+      <h2 class="text-xl font-semibold mb-4">
+        Key Metrics
+      </h2>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+        <article class="bg-white p-5 rounded-xl shadow-sm border">
+          <p class="text-slate-500 text-sm">Revenue</p>
+          <h3 class="text-3xl font-bold mt-2">€24,520</h3>
+        </article>
+
+        <article class="bg-white p-5 rounded-xl shadow-sm border">
+          <p class="text-slate-500 text-sm">Commission (15%)</p>
+          <h3 class="text-3xl font-bold mt-2 text-green-600">
+            €3,678
+          </h3>
+        </article>
+
+        <article class="bg-white p-5 rounded-xl shadow-sm border">
+          <p class="text-slate-500 text-sm">Conversions</p>
+          <h3 class="text-3xl font-bold mt-2">306</h3>
+        </article>
+
+        <article class="bg-white p-5 rounded-xl shadow-sm border">
+          <p class="text-slate-500 text-sm">Engagement Rate</p>
+          <h3 class="text-3xl font-bold mt-2 text-blue-600">
+            8.7%
+          </h3>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- ================================= -->
+    <!-- MIDDLE BLOCK: DRIVERS -->
+    <!-- ================================= -->
+
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8">
+
+      <!-- Revenue by Product -->
+      <article class="bg-white p-6 rounded-xl shadow-sm border">
+
+        <h2 class="text-lg font-semibold mb-4">
+          Revenue by Product
+        </h2>
+
+        <ul class="space-y-3">
+
+          <li class="flex justify-between border-b pb-2">
+            <span>Product A (€50)</span>
+            <span class="font-semibold">€5,000</span>
+          </li>
+
+          <li class="flex justify-between border-b pb-2">
+            <span>Product B (€120)</span>
+            <span class="font-semibold">€14,400</span>
+          </li>
+
+          <li class="flex justify-between">
+            <span>Product C (€80)</span>
+            <span class="font-semibold">€5,120</span>
+          </li>
+
+        </ul>
+
+      </article>
+
+      <!-- Platform Performance -->
+      <article class="bg-white p-6 rounded-xl shadow-sm border">
+
+        <h2 class="text-lg font-semibold mb-4">
+          Performance by Platform
+        </h2>
+
+        <ul class="space-y-3">
+
+          <li class="flex justify-between border-b pb-2">
+            <span>Instagram</span>
+            <span>100 Sales</span>
+          </li>
+
+          <li class="flex justify-between border-b pb-2">
+            <span>TikTok</span>
+            <span>140 Sales</span>
+          </li>
+
+          <li class="flex justify-between">
+            <span>YouTube</span>
+            <span>66 Sales</span>
+          </li>
+
+        </ul>
+
+      </article>
+
+    </section>
+
+    <!-- ================================= -->
+    <!-- BOTTOM BLOCK: PRODUCTS TABLE -->
+    <!-- ================================= -->
+
+    <section class="mb-8">
+
+      <h2 class="text-xl font-semibold mb-4">
+        Products
+      </h2>
+
+      <div class="bg-white rounded-xl shadow-sm border overflow-hidden">
+
+        <table class="w-full">
+
+          <thead class="bg-slate-100">
+
+            <tr>
+              <th class="text-left p-4">Product</th>
+              <th class="text-left p-4">Price</th>
+              <th class="text-left p-4">Revenue</th>
+              <th class="text-left p-4">Commission</th>
+            </tr>
+
+          </thead>
+
+          <tbody>
+
+            <tr class="border-t">
+              <td class="p-4">Product A</td>
+              <td class="p-4">€50</td>
+              <td class="p-4">€5,000</td>
+              <td class="p-4">€750</td>
+            </tr>
+
+            <tr class="border-t">
+              <td class="p-4">Product B</td>
+              <td class="p-4">€120</td>
+              <td class="p-4">€14,400</td>
+              <td class="p-4">€2,160</td>
+            </tr>
+
+            <tr class="border-t">
+              <td class="p-4">Product C</td>
+              <td class="p-4">€80</td>
+              <td class="p-4">€5,120</td>
+              <td class="p-4">€768</td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </section>
+
+    <!-- ================================= -->
+    <!-- PLATFORMS TABLE -->
+    <!-- ================================= -->
+
+    <section>
+
+      <h2 class="text-xl font-semibold mb-4">
+        Platforms
+      </h2>
+
+      <div class="bg-white rounded-xl shadow-sm border overflow-hidden">
+
+        <table class="w-full">
+
+          <thead class="bg-slate-100">
+
+            <tr>
+              <th class="text-left p-4">Platform</th>
+              <th class="text-left p-4">Reach</th>
+              <th class="text-left p-4">Engagement</th>
+              <th class="text-left p-4">Conversions</th>
+            </tr>
+
+          </thead>
+
+          <tbody>
+
+            <tr class="border-t">
+              <td class="p-4">Instagram</td>
+              <td class="p-4">60,000</td>
+              <td class="p-4">8%</td>
+              <td class="p-4">100</td>
+            </tr>
+
+            <tr class="border-t">
+              <td class="p-4">TikTok</td>
+              <td class="p-4">50,000</td>
+              <td class="p-4">12%</td>
+              <td class="p-4">140</td>
+            </tr>
+
+            <tr class="border-t">
+              <td class="p-4">YouTube</td>
+              <td class="p-4">35,000</td>
+              <td class="p-4">6%</td>
+              <td class="p-4">66</td>
+            </tr>
+
+          </tbody>
+
+        </table>
+
+      </div>
+
+    </section>
+
+  </main>
+
+</body>
+</html>
